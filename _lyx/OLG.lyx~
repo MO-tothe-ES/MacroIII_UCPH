@@ -1,0 +1,3275 @@
+#LyX 2.5 created this file. For more info see https://www.lyx.org/
+\lyxformat 643
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass article
+\begin_preamble
+% Assignment details
+\newcommand{\assignmenttitle}{Costs of businesscycles}
+\newcommand{\assignmentnumber}{Assignment 2}
+\newcommand{\coursename}{Macroeconomics III}
+\newcommand{\studentname}{Casper Moes}
+\newcommand{\studentid}{hwd362}
+\newcommand{\submissiondate}{25. October 2026}
+
+% Layout and typography
+\usepackage[left=4cm,right=4cm,top=3cm,bottom=3cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{mathtools,amssymb}
+\usepackage{amsthm}
+\usepackage{mathpazo} % Palatino text and matching mathematics
+\usepackage{microtype}
+\usepackage{booktabs}
+
+% Theorems and proofs
+\newtheorem{theorem}{Theorem}[section]
+\AddToHook{env/proof/begin}{\renewcommand{\proofname}{Proof}}
+
+% Paragraph spacing
+\usepackage{setspace}
+\onehalfspacing
+\raggedbottom
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.5em}
+\setlength{\emergencystretch}{2em}
+
+% Headings
+\usepackage{titlesec}
+\renewcommand{\thesubsection}{\alph{subsection}}
+
+\titleformat{\section}
+  {\large\bfseries}{\thesection}{0.6em}{}
+
+\titleformat{\subsection}
+  {\normalsize\bfseries}{\thesubsection)}{0.6em}{}
+
+\titleformat{\subsubsection}
+  {\normalsize\itshape}{\thesubsubsection}{0.6em}{}
+
+\titlespacing*{\section}{0pt}{1.5em}{0.4em}
+\titlespacing*{\subsection}{0pt}{1em}{0.25em}
+\titlespacing*{\subsubsection}{0pt}{0.8em}{0.2em}
+
+% Lists
+\usepackage{enumitem}
+\setlist{
+  leftmargin=*,
+  itemsep=0.15em,
+  topsep=0.3em,
+  parsep=0pt
+}
+
+% Equation numbering
+\numberwithin{equation}{section}
+
+% Table and figure numbering
+% Independent of sections and subsections
+\counterwithout{table}{subsection}
+\counterwithout{table}{section}
+\counterwithout{figure}{subsection}
+\counterwithout{figure}{section}
+
+\renewcommand{\thetable}{\arabic{table}}
+\renewcommand{\thefigure}{\arabic{figure}}
+
+% Mathematical notation
+\newcommand{\E}{\mathbb{E}}
+\DeclareMathOperator{\Var}{Var}
+\DeclareMathOperator{\Cov}{Cov}
+\newcommand{\R}{\mathbb{R}}
+
+% Optional emphasis for main results
+\newenvironment{keyresult}
+  {\par\addvspace{0.5em}\noindent
+   \textbf{Key result.}\enspace\ignorespaces}
+  {\par\addvspace{0.5em}\ignorespacesafterend}
+
+% Page numbers and hyperlinks
+\pagestyle{plain}
+
+\usepackage{xcolor}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+
+\hypersetup{
+  pdftitle={\assignmenttitle},
+  pdfauthor={\studentname},
+  pdfsubject={\coursename\space--\space\assignmentnumber}
+}
+
+\urlstyle{same}
+
+% Compact automatic title
+\AtBeginDocument{%
+  \begingroup
+    \setstretch{1}
+    \setlength{\parskip}{0pt}
+    \raggedright
+    {\small\coursename\enspace/\enspace\assignmentnumber\par}
+    \vspace{0.6em}
+    {\LARGE\bfseries\assignmenttitle\par}
+    \vspace{0.6em}
+    {\small\studentname\enspace(\studentid)\hfill\submissiondate\par}
+    \vspace{1.5em}
+  \endgroup
+}
+\end_preamble
+\use_default_options true
+\maintain_unincluded_children no
+\language american
+\language_package default
+\inputencoding utf8
+\fontencoding auto
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts false
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command default
+\index_command default
+\float_placement class
+\float_alignment class
+\paperfontsize default
+\spacing single
+\use_hyperref false
+\papersize default
+\use_geometry false
+\use_package amsmath 1
+\use_package amssymb 1
+\use_package cancel 1
+\use_package esint 1
+\use_package mathdots 1
+\use_package mathtools 1
+\use_package mhchem 1
+\use_package stackrel 1
+\use_package stmaryrd 1
+\use_package undertilde 1
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date false
+\justification default
+\crossref_package refstyle
+\use_formatted_ref 0
+\use_minted 0
+\use_lineno 0
+\backgroundcolor none
+\fontcolor none
+\notefontcolor lightgray
+\boxbgcolor red
+\table_border_color default
+\table_odd_row_color default
+\table_even_row_color default
+\table_alt_row_colors_start 1
+\index Index
+\shortcut idx
+\color #008080
+\end_index
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation default
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle default
+\tablestyle default
+\tracking_changes false
+\output_changes false
+\change_bars false
+\postpone_fragile_content true
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\docbook_mathml_version 0
+\end_header
+
+\begin_body
+
+\begin_layout Section
+Overlapping Generations (OLG) - Exogenous labour
+\end_layout
+
+\begin_layout Subsection
+Model (General utility function)
+\end_layout
+
+\begin_layout Subsubsection
+Demographics
+\end_layout
+
+\begin_layout Standard
+The number of workers evolve exogenously with growth rate 
+\begin_inset Formula $n$
+\end_inset
+
+:
+\begin_inset Formula 
+\begin{equation}
+L_{t+1}=(1+n)L_{t}.
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Note that 
+\begin_inset Formula $L_{t}$
+\end_inset
+
+ is the number of workers (young households) not the total population.
+ Therefore if there exists 
+\begin_inset Formula $L_{t}$
+\end_inset
+
+ young people these were born by the currently old people (that was young in 
+\begin_inset Formula $t-1$
+\end_inset
+
+):
+ 
+\begin_inset Formula 
+\[
+L^{young\:at\:t}_{t}=(1+n)L^{old\:at\;t}_{t-1}\iff L^{old\:at\;t}_{t-1}=\frac{L^{young\:at\:t}_{t}}{1+n},
+\]
+
+\end_inset
+
+ and thus there exists 
+\begin_inset Formula $L^{young\:at\:t}_{t}/(1+n)=L_{t}/(1+n)$
+\end_inset
+
+ old households if there exists.
+\end_layout
+
+\begin_layout Subsubsection
+Households
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+Budget constraint and timing:
+ 
+\series default
+Each period 
+\begin_inset Formula $t$
+\end_inset
+
+ households hold some level of assets 
+\begin_inset Formula $a_{t}\in\mathbb{R}$
+\end_inset
+
+ that pay 
+\begin_inset Formula $r_{t}$
+\end_inset
+
+ dureing the period and depreciates with rate 
+\begin_inset Formula $\delta$
+\end_inset
+
+.
+ They also work inelastically (
+\begin_inset Formula $\ell=1$
+\end_inset
+
+) and receive 
+\begin_inset Formula $w_{t}$
+\end_inset
+
+ in the begging of the period (and can only receive rent on this by investing).
+ In short their resources are 
+\begin_inset Formula $(1+r_{t}-\delta)a_{t}+w_{t}$
+\end_inset
+
+.
+ This can either be spend on consumption 
+\begin_inset Formula $c_{t}$
+\end_inset
+
+ or assets for old age 
+\begin_inset Formula $a_{t+1}$
+\end_inset
+
+.
+ Combined their budget constraint is on the standard form
+\begin_inset Formula 
+\[
+a_{t+1}+c_{t}=(1+r_{t}-\delta)a_{t}+w_{t}.
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+However this depends on the 
+\begin_inset Formula $age\in{young,old}$
+\end_inset
+
+ of the household.
+ Young households are born without assets (i.e.
+ 
+\begin_inset Formula $a_{t}=0$
+\end_inset
+
+) and we denote their consumption 
+\begin_inset Formula $c_{1,t}$
+\end_inset
+
+ (in period 
+\begin_inset Formula $t$
+\end_inset
+
+).
+ Thus the young households BC is 
+\begin_inset Formula $a_{t+1}+c_{1,t}=w_{t}$
+\end_inset
+
+.
+ Old households don't work (i.e.
+ 
+\begin_inset Formula $w_{t}=0$
+\end_inset
+
+) and their consumption (in period 
+\begin_inset Formula $t+1$
+\end_inset
+
+) is denoted 
+\begin_inset Formula $c_{2,t+1}$
+\end_inset
+
+ and their BC is 
+\begin_inset Formula $c_{2,t+1}=(1+r_{t+1}-\delta)a_{t+1}$
+\end_inset
+
+.
+ Thus combined we have the budget constraint for households born in period 
+\begin_inset Formula $t$
+\end_inset
+
+
+\begin_inset Formula 
+\[
+\underbrace{c_{1,t}+\frac{c_{2,t+1}}{1+r_{t+1}-\delta}}_{PV\,consumption}=\underbrace{w_{t}}_{PV\,income}.
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+Utility:
+ 
+\series default
+Households only derive utility from their own consumption and they discount the future with discount factor 
+\begin_inset Formula $\beta\in[0,1)$
+\end_inset
+
+ thus households lifetime utility is
+\begin_inset Formula 
+\begin{align*}
+V & =u(c_{1,t})+\beta u(c_{2,t+1}).
+\end{align*}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+Optimization:
+ 
+\series default
+Households don't affect wages (implied by perfect factor-market competition) and thus they solve
+\begin_inset Formula 
+\begin{align*}
+\max_{c_{1,t},c_{2,t+1}} & u(c_{1,t})+\beta u(c_{2,t+1})\\
+ & s.t.\\
+w_{t} & =c_{1,t}+\frac{c_{2,t+1}}{1+r_{t+1}-\delta}.
+\end{align*}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+The lagrangian is (note the signs on the lambda term does not matter when the constraint is binding i.e.
+ 
+\begin_inset Formula $=$
+\end_inset
+
+ as supposed to 
+\begin_inset Formula $\geq$
+\end_inset
+
+ or 
+\begin_inset Formula $\leq$
+\end_inset
+
+)
+\begin_inset Formula 
+\[
+\mathcal{L}=u(c_{1,t})+\beta u(c_{2,t+1})-\lambda\left(c_{1,t}+\frac{c_{2,t+1}}{1+r_{t+1}-\delta}-w_{t}\right),
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+with first order conditions
+\begin_inset Formula 
+\begin{align*}
+\frac{\partial\mathcal{L}}{\partial c_{1,t}}=0: & u'(c_{1,t})=\lambda\\
+\frac{\partial\mathcal{L}}{\partial c_{2,t+1}}=0: & \beta u'(c_{2,t+1})=\lambda\frac{1}{1+r_{t+1}-\delta}\\
+\frac{\partial\mathcal{L}}{\partial\lambda}=0: & w_{t}=c_{1,t}+\frac{c_{2,t+1}}{1+r_{t+1}-\delta}.
+\end{align*}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+The first two yield the (consumption) Euler equation of the model
+\begin_inset Formula 
+\begin{equation}
+u'(c_{1,t})=\beta(1+r_{t+1}-\delta)u'(c_{2,t+1})
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+and the last is simply the budget constraint.
+ 
+\begin_inset Formula 
+\begin{equation}
+w_{t}=c_{1,t}+\frac{c_{2,t+1}}{1+r_{t+1}-\delta}.
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+These are the 
+\series bold
+only two household conditions.
+
+\series default
+ Thus the household block of the model takes as inputs 
+\begin_inset Formula $w_{t}$
+\end_inset
+
+ and 
+\begin_inset Formula $r_{t+1}$
+\end_inset
+
+ and outputs 
+\begin_inset Formula $c_{1,t}$
+\end_inset
+
+ and 
+\begin_inset Formula $c_{2,t+1}$
+\end_inset
+
+.
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+Note that the problem could also be solves with two lagrange multipliers (like in the infinitely lived household problems).
+ The Lagrangian is
+\begin_inset Formula 
+\[
+\mathcal{L}=u(c_{1,t})+\beta u(c_{2,t+1})-\lambda\left(a_{t+1}+c_{1,t}-w_{t}\right)-\mu\left(c_{2,t+1}-(1+r_{t+1}-\delta)a_{t+1}\right),
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+with first order conditions
+\begin_inset Formula 
+\begin{align*}
+\frac{\partial\mathcal{L}}{\partial c_{1,t}}=0: & u'(c_{1,t})=\lambda\\
+\frac{\partial\mathcal{L}}{\partial c_{2,t+1}}=0: & \beta u'(c_{2,t+1})=\mu\\
+\frac{\partial\mathcal{L}}{\partial a_{t+1}}=0: & \lambda=\mu(1+r_{t+1}-\delta)
+\end{align*}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+(along with the budget constraint - i.e.
+ 
+\begin_inset Formula $\frac{\partial\mathcal{L}}{\partial\lambda}=0$
+\end_inset
+
+ and 
+\begin_inset Formula $\frac{\partial\mathcal{L}}{\partial\mu}=0$
+\end_inset
+
+.
+ Combine the three equations above to get the EE:
+\begin_inset Formula 
+\[
+u'(c_{1,t})=\lambda=\mu(1+r_{t+1}-\delta)=\beta u'(c_{2,t+1})(1+r_{t+1}-\delta).
+\]
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsubsection
+Firms
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+Production technology:
+
+\series default
+ Firms produce according to a simple CD function with constant exogenous TFP
+\begin_inset Formula 
+\[
+Y_{t}=F(K_{t},L_{t})=AK^{\alpha}_{t}L^{1-\alpha}_{t}
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+Optimality:
+ 
+\series default
+They optimise profits under perfect competetion (i.e.
+ they percieve 
+\begin_inset Formula $w_{t}$
+\end_inset
+
+ and 
+\begin_inset Formula $r_{t}$
+\end_inset
+
+ as given):
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\[
+\max_{K_{t},L_{t}}AK^{\alpha}_{t}L^{1-\alpha}_{t}-\left(w_{t}L_{t}+r_{t}K_{t}\right),
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+with the FOCs
+\begin_inset Formula 
+\begin{align}
+w_{t} & =(1-\alpha)Ak^{\alpha}_{t}\\
+r_{t} & =\alpha Ak^{\alpha-1}_{t}.
+\end{align}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Thus the firm block of the model takes capital per worker 
+\begin_inset Formula $k_{t}$
+\end_inset
+
+ as input and outputs wages and rents (
+\begin_inset Formula $r_{t}$
+\end_inset
+
+ and 
+\begin_inset Formula $w_{t}$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Subsubsection
+Capital transition 
+\end_layout
+
+\begin_layout Standard
+Define the 
+\series bold
+total saving
+\series default
+ as 
+\begin_inset Formula 
+\begin{equation}
+S_{t}=a_{t+1}L_{t},
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+that is the saving of each young household 
+\begin_inset Formula $a_{t+1}$
+\end_inset
+
+ scaled by the number of young households (i.e.
+ workers) 
+\begin_inset Formula $L_{t}$
+\end_inset
+
+.
+ 
+\end_layout
+
+\begin_layout Standard
+The 
+\series bold
+capital
+\series default
+ 
+\series bold
+transition equation 
+\series default
+is not the standard 
+\begin_inset Formula $K_{t+1}=S_{t}+(1-\delta)K_{t}$
+\end_inset
+
+ but simply 
+\begin_inset Formula $K_{t+1}=S_{t}$
+\end_inset
+
+.
+ This is because old households dont save anything and thus consume all their capital (remember capital and consumption goods are interchangable).
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+Another equivalent intepretation is that old households sell all their assets to young people.
+\end_layout
+
+\end_inset
+
+
+\begin_inset Formula 
+\begin{align}
+K_{t+1} & =S_{t}+\underbrace{(1-\delta)K_{t}}_{surviving\:capital}-\underbrace{(1-\delta)K_{t}}_{old\;consume}=S_{t}.
+\end{align}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Note that this is really the asset market clearing condition where all assets (that only young households hold) are held in capital:
+\begin_inset Formula 
+\[
+K_{t+1}=a_{t+1}L_{t}=S_{t}
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsubsection
+Equilibrium
+\end_layout
+
+\begin_layout Standard
+The above sections named equations (from 1 to 7) describe the models equilibrium conditions.
+ The whole model equilibrium path can be formulated as a system of equations
+\begin_inset Formula 
+\[
+\begin{bmatrix}L_{t+1}-(1+n)L_{t}\\
+u'(c_{1,t})-\beta(1+r_{t+1}-\delta)u'(c_{2,t+1})\\
+w_{t}-\left(c_{1,t}+\frac{c_{2,t+1}}{1+r_{t+1}}\right)\\
+w_{t}-(1-\alpha)Ak^{\alpha}_{t}\\
+r_{t}-\alpha Ak^{\alpha-1}_{t}\\
+S_{t}-a_{t+1}L_{t}\\
+K_{t+1}-S_{t}\\
+\forall t\geq0,\quad K_{0},L_{0}\:given
+\end{bmatrix}=\mathbf{0}.
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+This is generally very difficult to solve but for logarithmic utility it is tractable to do by hand as we will see in the next chapter.
+\end_layout
+
+\begin_layout Subsection
+Tractable model 
+\end_layout
+
+\begin_layout Subsubsection
+Households
+\end_layout
+
+\begin_layout Standard
+Assume the simple log utility (where income and substitution effects cancel and thus allows for a closed form solution of the model):
+\begin_inset Formula 
+\[
+u(c)=\ln(c)\implies u'(c)=\frac{1}{c}
+\]
+
+\end_inset
+
+thus using the household optimality conditions derived in the former section we have
+\begin_inset Formula 
+\[
+u'(c_{1,t})=\beta(1+r_{t+1}-\delta)u'(c_{2,t+1})\implies c_{2,t+1}=\beta(1+r_{t+1}-\delta)c_{1,t}
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Using the BC to replace 
+\begin_inset Formula $c_{2,t+1}$
+\end_inset
+
+ with an equation depending on 
+\begin_inset Formula $c_{1,t}$
+\end_inset
+
+ (in order to isolate 
+\begin_inset Formula $c_{1,t}$
+\end_inset
+
+):
+ 
+\begin_inset Formula 
+\[
+w_{t}=c_{1,t}+\frac{c_{2,t+1}}{1+r_{t+1}-\delta}\iff c_{2,t+1}=(1+r_{t+1}-\delta)\left(w_{t}-c_{t,1}\right).
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Inserting into the EE (Euler Equation) to find the optimal 
+\begin_inset Formula $c_{1,t}$
+\end_inset
+
+
+\begin_inset Formula 
+\begin{align*}
+(1+r_{t+1}-\delta)\left(w_{t}-c_{t,1}\right) & =\beta(1+r_{t+1}-\delta)c_{1,t}\\
+ & \iff\\
+ & c_{t,1}=\frac{w_{t}}{1+\beta}
+\end{align*}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Insert this into EE to find the optimal 
+\begin_inset Formula $c_{2,t+1}$
+\end_inset
+
+
+\begin_inset Formula 
+\[
+c_{2,t+1}=\beta(1+r_{t+1}-\delta)\frac{w_{t}}{1+\beta}.
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Again use 
+\begin_inset Formula $c_{t,1}=\frac{w_{t}}{1+\beta}$
+\end_inset
+
+ now along with the BC,
+ which yields the young households savings 
+\begin_inset Formula $a_{t+1}$
+\end_inset
+
+:
+\begin_inset Formula 
+\[
+a_{t+1}+\underbrace{\frac{w_{t}}{1+\beta}}_{=c_{1,t}}=w_{t}\iff a_{t+1}=w_{t}\frac{\beta}{1+\beta}.
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+Households optimality conditions collected:
+
+\series default
+ The household side answers the following.
+ how much to consume when young and when old:
+\begin_inset Formula 
+\[
+c_{t,1}=\frac{w_{t}}{1+\beta},\qquad c_{2,t+1}=\beta(1+r_{t+1}-\delta)\frac{w_{t}}{1+\beta}
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+and how much to save in the first period (to carry into the next):
+\begin_inset Formula 
+\[
+a_{t+1}=w_{t}\frac{\beta}{1+\beta}.
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+So just like before (in the more general case where we didn't assume a utility function) the household takes rent and wage as input at outputs consumption and savings.
+\end_layout
+
+\begin_layout Subsubsection
+Capital accumulation
+\end_layout
+
+\begin_layout Standard
+Divide by the number of workers (young households) in period 
+\begin_inset Formula $t$
+\end_inset
+
+
+\begin_inset Formula 
+\[
+\frac{K_{t+1}}{L_{t}}=\frac{S_{t}}{L_{t}},
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+and use that 
+\begin_inset Formula $\frac{K_{t+1}}{L_{t}}=\frac{L_{t+1}K_{t+1}}{L_{t+1}L_{t}}=k_{t+1}\frac{L_{t+1}}{L_{t}}=k_{t+1}\frac{(1+n)L_{t}}{L_{t}}=k_{t+1}(1+n)$
+\end_inset
+
+ along with the definition of 
+\begin_inset Formula $S_{t}=a_{t+1}L_{t}$
+\end_inset
+
+ to get
+\begin_inset Formula 
+\begin{align*}
+k_{t+1}(1+n) & =\frac{a_{t+1}L_{t}}{L_{t}}=a_{t+1},
+\end{align*}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+and finally insert the optimal saving from above 
+\begin_inset Formula $a_{t+1}=w_{t}\frac{\beta}{1+\beta}$
+\end_inset
+
+ and the optimality-condition of the firm 
+\begin_inset Formula $w_{t}=(1-\alpha)Ak^{\alpha}_{t}$
+\end_inset
+
+
+\begin_inset Formula 
+\begin{align*}
+k_{t+1}(1+n) & =w_{t}\frac{\beta}{1+\beta}=(1-\alpha)Ak^{\alpha}_{t}\frac{\beta}{1+\beta}.
+\end{align*}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+By diving with 
+\begin_inset Formula $(1+n)$
+\end_inset
+
+ we have 
+\begin_inset Formula $\phi$
+\end_inset
+
+,
+ the transition equation of capital per worker:
+\begin_inset Formula 
+\begin{equation}
+k_{t+1}=\phi(k_{t})=k^{\alpha}_{t}\frac{(1-\alpha)\beta A}{(1+\beta)(1+n)}.
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsubsection
+Steady state
+\end_layout
+
+\begin_layout Standard
+Define the steady state as usual (no variables change) and start with the transition equation (since this is simply an equation with one unknown in steady state and thus pins down 
+\begin_inset Formula $k$
+\end_inset
+
+):
+\begin_inset Formula 
+\begin{align*}
+\phi(k) & =k\iff k=k^{\alpha}\frac{(1-\alpha)\beta A}{(1+\beta)(1+n)}\iff k^{1-\alpha}=\frac{(1-\alpha)\beta A}{(1+\beta)(1+n)}\\
+ & \iff k=\left(\frac{(1-\alpha)\beta A}{(1+\beta)(1+n)}\right)^{\frac{1}{1-\alpha}}
+\end{align*}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+We have found the SS capital per worker / young HH and the rest of the model falls into place:
+ Since 
+\begin_inset Formula 
+\[
+w=(1-\alpha)Ak^{\alpha},\quad r=\alpha Ak^{\alpha-1}
+\]
+
+\end_inset
+
+ are simply functions of 
+\begin_inset Formula $k$
+\end_inset
+
+ we know have the wage and rent and since 
+\begin_inset Formula 
+\[
+c_{1}=\frac{w}{1+\beta},\quad c_{2}=\beta(1+r)\frac{w}{1+\beta},\quad a=w\frac{\beta}{1+\beta}
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+are functions of 
+\begin_inset Formula $w$
+\end_inset
+
+ and 
+\begin_inset Formula $r$
+\end_inset
+
+,
+ we have solved for all the steady state endogenous variables and the hardest work is over.
+ Now we begin analysing the models equilibrium (steady state).
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+Steady state uniqueness and stability:
+
+\series default
+ For 
+\begin_inset Formula $\alpha\in(0,1)$
+\end_inset
+
+ the transition equation is concave and fulfills the Inada conditions.
+ Thus the SS is unique and stable (exactly the same argument as in the Solow growth model).
+ Thus for any 
+\begin_inset Formula $k_{0}>0$
+\end_inset
+
+ the model converges asymptotically to its steady state described by the 6 equations above.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Graphics
+	filename pasted2.png
+	scale 60
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsection
+Welfare analysis (tractable model)
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+Pareto improvements and the social planner:
+ 
+\series default
+The question is simple:
+ Can the model be in a state where a social planner (i.e.
+ government) could conduct Pareto improvements.
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+Why isn't the question:
+ what is the choices that maximise the total utility of the people and how the social planner could obtain this by tinkering with the incentives of the decentralized market equilibrium?
+ Simply because economists don't know how (or want) to decide the relative importance of utility of different persons.
+ So we instead ask the weaker question:
+ can we make some happier without hurting anybody,
+ which of couse is desirable.
+\end_layout
+
+\end_inset
+
+ To see under what conditions we can implement Pareto improvements we first solve the social planners problem.
+ Remember the social planner maximises something (welfare or consumption) under the economies resource constraint.
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+Deriving the resource constraint:
+ 
+\series default
+The economy produces resource 
+\begin_inset Formula $Y_{t}=F(K_{t},L_{t})$
+\end_inset
+
+ and has resource stock 
+\begin_inset Formula $K_{t}$
+\end_inset
+
+ evolving according to 
+\begin_inset Formula $K_{t+1}=(1-\delta)K_{t}+I_{t}$
+\end_inset
+
+ and this can be used for consumption and investment.
+ Thus
+\begin_inset Formula 
+\[
+Y_{t}=C_{t}+I_{t}.
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Insert 
+\begin_inset Formula $I_{t}=K_{t+1}-(1-\delta)K_{t}$
+\end_inset
+
+
+\begin_inset Formula 
+\begin{align*}
+Y_{t} & =C_{t}+K_{t+1}-(1-\delta)K_{t}\\
+\underbrace{Y_{t}+(1-\delta)K_{t}}_{resources} & =\underbrace{C_{t}+K_{t+1}}_{uses}.
+\end{align*}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Rewrite using the model equations to get
+\begin_inset Formula 
+\begin{align*}
+AK^{\alpha}_{t}L^{1-\alpha}_{t}+(1-\delta)K_{t} & =C_{t}+K_{t+1}\\
+Ak^{\alpha}_{t}+(1-\delta)k_{t} & =c_{t}+(1+n)k_{t+1}
+\end{align*}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Imposing steady state yields
+\begin_inset Formula 
+\begin{align*}
+Ak^{\alpha}+(1-\delta)k & =c+(1+n)k\\
+c & =Ak^{\alpha}-(n+\delta)
+\end{align*}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Here we derive the golden rule for consumption and thus solve
+\begin_inset Formula 
+\begin{align*}
+k^{gr}=\arg\max_{k} & Ak^{\alpha}-(n+\delta)k,
+\end{align*}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+with the solution 
+\begin_inset Formula 
+\begin{align*}
+f'(k^{gr})=\alpha A(k^{gr})^{\alpha-1} & =n+\delta\\
+k^{gr} & =\left(\frac{\alpha A}{n+\delta}\right)^{\frac{1}{1-\alpha}}
+\end{align*}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+Interpretation of golden rule:
+
+\series default
+ It is easiest to first set 
+\begin_inset Formula $n=0$
+\end_inset
+
+ and see
+\begin_inset Formula 
+\[
+f'(k^{gr})=\delta,
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+i.e.
+ the marginal product (the return) in steady state should be equal to the increased maintanece costs 
+\begin_inset Formula $\delta$
+\end_inset
+
+.
+ For 
+\begin_inset Formula $\delta=0$
+\end_inset
+
+ we have
+\begin_inset Formula 
+\[
+f'(k^{gr})=n,
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+with a similar interpretation:
+ the gains from increasing capital per worker is 
+\begin_inset Formula $f'(k^{gr})$
+\end_inset
+
+ and the costs of maintaining this new level is 
+\begin_inset Formula $n$
+\end_inset
+
+ each period.
+ Together we have 
+\begin_inset Formula $f'(k^{gr})=n+\delta$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsubsection
+Comparing market eq.
+ with golden rule
+\end_layout
+
+\begin_layout Standard
+We know that in the desentralized economy where each agent makes their own choice we got
+\begin_inset Formula 
+\[
+f'(k^{*})=\alpha A\left(k^{*}\right)^{\alpha-1}=\alpha A\left(\left(\frac{(1-\alpha)\beta A}{(1+\beta)(1+n)}\right)^{\frac{1}{1-\alpha}}\right)^{\alpha-1}=\alpha A\frac{(1+\beta)(1+n)}{(1-\alpha)\beta A}.
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+This can theoretically be larger than 
+\begin_inset Formula $k^{gr}$
+\end_inset
+
+ (let 
+\begin_inset Formula $\delta=0$
+\end_inset
+
+ like in the slides):
+\begin_inset Formula 
+\begin{align*}
+f'(k^{*}) & <f'(k^{gr})=n\\
+\alpha\frac{(1+\beta)}{(1-\alpha)\beta}(1+n) & <n\\
+\alpha\frac{(1+\beta)}{(1-\alpha)\beta} & <n\left(1-\alpha\frac{(1+\beta)}{(1-\alpha)\beta}\right)\\
+\frac{\alpha\frac{(1+\beta)}{(1-\alpha)\beta}}{1-\alpha\frac{(1+\beta)}{(1-\alpha)\beta}} & <n.
+\end{align*}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+In this situation (which however requires very unrealistic parameter assumptions) the social planner could make a Pareto improvement.
+ For example by making young households consume more today (disinvest) and reallocate consumption so that they are equally (or more) happy when old since the total consumption with this new and lower 
+\begin_inset Formula $k^{gr}<k^{*}$
+\end_inset
+
+ must be greater,
+ 
+\begin_inset Formula $c^{gr}>c^{*}$
+\end_inset
+
+.
+ This however assumes government transfers are costless.
+\end_layout
+
+\begin_layout Standard
+Another way (without this assumption) would be to force young people to transfer money to old people and then recieve compensation in old age which makes them equally or more happy.
+ How can we be sure this is possible?
+ In market equilibrium young HH's save (and want to save) at the rate af return 
+\begin_inset Formula $f'(k^{*})$
+\end_inset
+
+ (remember 
+\begin_inset Formula $\delta=0$
+\end_inset
+
+).
+ But because the next young generation will have increased by 
+\begin_inset Formula $n>f'(k^{*})$
+\end_inset
+
+ and if they are forced to contribute the same amount per person this system has a higher rate of return than capital investment.
+\end_layout
+
+\begin_layout Standard
+Lets say we force everyone to contribute 
+\begin_inset Formula $100kr$
+\end_inset
+
+ then the rate of return will be
+\begin_inset Formula 
+\[
+\frac{100kr\cdot L_{t+1}-100kr\cdot L_{t}}{100kr\cdot L_{t}}=n>f'(k^{*}).
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+We keep increasing the amount to donate (thus keep decreasing investment) until 
+\begin_inset Formula $f'(k^{*})=f'(g^{gr})$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Subsection
+Adding government
+\end_layout
+
+\begin_layout Standard
+Now we look towards solutions to the potential dynamic inefficiency and also investigate general properties (such as non-Ricardian equvalence) in an OLG model with a government.
+ In this section we abstract from depreciation at set 
+\begin_inset Formula $\delta=0$
+\end_inset
+
+ (like in the lectures).
+\end_layout
+
+\begin_layout Subsubsection
+Government
+\end_layout
+
+\begin_layout Standard
+The government (much like the household) consists of a budget constraint and a policy function (i.e.
+ how to react given the situation).
+ 
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+Budget constraint:
+
+\series default
+ The government issues one-period real bonds paying out 
+\begin_inset Formula $r_{t}$
+\end_inset
+
+ and spends 
+\begin_inset Formula $G_{t}$
+\end_inset
+
+.
+ Thus in every period they pay back the value of the bonds 
+\begin_inset Formula $B_{t}$
+\end_inset
+
+ plus interest 
+\begin_inset Formula $r_{t}B_{t}$
+\end_inset
+
+ and spend 
+\begin_inset Formula $G_{t}$
+\end_inset
+
+,
+ which is the expenses they have to cover somehow.
+ They can cover it by halling in taxes from young people_ 
+\begin_inset Formula $T_{t}=\tau_{t}L_{t}$
+\end_inset
+
+ and by issuing new bonds 
+\begin_inset Formula $B_{t+1}$
+\end_inset
+
+.
+ The governments total budget constraint is thus
+\begin_inset Formula 
+\[
+\underbrace{B_{t+1}+\tau_{t}L_{t}}_{income}=\underbrace{(1+r_{t})B_{t}+G_{t}}_{expenses}.
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+In the OLG models of the lectures we assume that government spending does not affect anything (i.e.
+ government spending is just piled and burned).
+\end_layout
+
+\begin_layout Subsubsection
+Households
+\end_layout
+
+\begin_layout Standard
+Households are almost unchanged but we add a tax to the budget constraint,
+ which is subtracted from the income side of the constraint:
+\begin_inset Formula 
+\[
+a_{t+1}+c_{t}=(1+r_{t})a_{t}+w_{t}-\tau_{t}.
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Like before:
+ young households don't hold assets 
+\begin_inset Formula $a_{t}=0$
+\end_inset
+
+ and old households don't have income and is not taxed.
+ The households thus solves the following constrained optimization problem
+\begin_inset Formula 
+\begin{align*}
+\max & u(c_{t,1})+\beta u(c_{2,t+1})\\
+ & s.t.\\
+a_{t+1}+c_{1,t} & =w_{t}-\tau_{t}\\
+c_{2,t} & =(1+r_{t+1})a_{t+1}.
+\end{align*}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Note that the only difference to the problem without taxes is the budget constraints which can be combined to
+\begin_inset Formula 
+\begin{equation}
+c_{1,t}+\frac{c_{2,t+1}}{1+r_{t+1}}=w_{t}-\tau_{t}.
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Thus the solution is not surprisingly very similar.
+ Firstly the Euler equation is identical to the problem without taxes:
+\begin_inset Formula 
+\begin{align}
+u'(c_{t,1}) & =\beta(1+r_{t})u(c_{2,t+1}).
+\end{align}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Because the taxes are lump sum they do not change the trade-of of consumption today vs tomorrow.
+ The taxes simply makes the households poorer.
+ 
+\end_layout
+
+\begin_layout Standard
+With log preferences EE becomes
+\begin_inset Formula 
+\[
+c_{2,t+1}=\beta(1+r_{t})c_{t,1},
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+inserting the budget constraint 
+\begin_inset Formula $c_{1,t}+\frac{c_{2,t+1}}{1+r_{t+1}}=w_{t}-\tau_{t}\iff c_{2,t+1}=\left(w_{t}-\tau_{t}-c_{1,t}\right)(1+r_{t+1})$
+\end_inset
+
+ then lets us isolate 
+\begin_inset Formula $c_{1,t}$
+\end_inset
+
+:
+\begin_inset Formula 
+\begin{align*}
+\left(w_{t}-\tau_{t}-c_{1,t}\right)(1+r_{t+1}) & =\beta(1+r_{t})c_{t,1}\\
+w_{t}-\tau_{t}-c_{1,t} & =\beta c_{t,1}\\
+w_{t}-\tau_{t} & =(\beta+1)c_{t,1}
+\end{align*}
+
+\end_inset
+
+
+\begin_inset Formula 
+\begin{equation}
+c_{t,1}=\frac{w_{t}-\tau_{t}}{1+\beta},
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+which we insert into the EE to find 
+\begin_inset Formula $c_{2,t+1}$
+\end_inset
+
+
+\begin_inset Formula 
+\begin{equation}
+c_{2,t+1}=\beta(1+r_{t})\frac{w_{t}-\tau_{t}}{1+\beta},
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+and finally 
+\begin_inset Formula $a_{t+1}$
+\end_inset
+
+ is found by plugging 
+\begin_inset Formula $c_{1,t}$
+\end_inset
+
+ into the young-households budget constraint
+\begin_inset Formula 
+\begin{align*}
+a_{t+1}+c_{1,t} & =w_{t}-\tau_{t}\\
+a_{t+1}+\frac{w_{t}-\tau_{t}}{1+\beta} & =w_{t}-\tau_{t}
+\end{align*}
+
+\end_inset
+
+
+\begin_inset Formula 
+\begin{equation}
+a_{t+1}=\frac{\beta}{1+\beta}\left(w_{t}-\tau_{t}\right).
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+From 
+\begin_inset Formula $c_{t,1}=\frac{w_{t}-\tau_{t}}{1+\beta}$
+\end_inset
+
+ and 
+\begin_inset Formula $c_{2,t+1}=\beta(1+r_{t})\frac{w_{t}-\tau_{t}}{1+\beta}$
+\end_inset
+
+ we see that taxes on households (when young) actually do affect consumption - Ricardian equivalence is broken (i.e.
+ the consumption depends on the taxes in some specific periods,
+ and not on the whole infinitely discounted path of taxes).
+ 
+\end_layout
+
+\begin_layout Standard
+This is because taxes (and transfers) are only levied on the household when its young.
+ Therefore a young household recieving a transfer in period 
+\begin_inset Formula $t$
+\end_inset
+
+ will increase spending,
+ because they know they cannot be taxed when old.
+\end_layout
+
+\begin_layout Subsubsection
+Capital accumulation (in equilibrium)
+\end_layout
+
+\begin_layout Standard
+Just like before the asset-market clearing conditions (all assets - which are only held by young people (
+\begin_inset Formula $L_{t}$
+\end_inset
+
+) must be held in capital) is
+\begin_inset Formula 
+\[
+K_{t+1}=a_{t+1}L_{t}.
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Inserting the above equation for 
+\begin_inset Formula $a_{t+1}$
+\end_inset
+
+ (assets per young household) yields
+\begin_inset Formula 
+\[
+K_{t+1}=\frac{\beta}{1+\beta}\left(w_{t}-\tau_{t}\right)L_{t}
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Inserting 
+\begin_inset Formula $w_{t}$
+\end_inset
+
+
+\begin_inset Formula 
+\begin{align*}
+K_{t+1} & =\frac{\beta}{1+\beta}\left(\underbrace{(1-\alpha)\left(\frac{K_{t}}{L_{t}}\right)^{\alpha}}_{(1-\alpha)k^{\alpha}_{t}}-\tau_{t}\right)L_{t}\\
+ & =\frac{\beta}{1+\beta}\left((1-\alpha)k^{\alpha}_{t}-\tau_{t}\right)L_{t}
+\end{align*}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+To simplify the problem of finding the steady state one can divide by 
+\begin_inset Formula $L_{t}$
+\end_inset
+
+.
+\begin_inset Formula 
+\begin{equation}
+k_{t+1}(1+n)=\frac{\beta}{1+\beta}\left((1-\alpha)k^{\alpha}_{t}-\tau_{t}\right).
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Let us analyse what happenes when the government spends 
+\begin_inset Formula $g_{t}=\tau_{t}$
+\end_inset
+
+ (i.e.
+ in every period the government taxes the citizens to cover the spending 
+\begin_inset Formula $g_{t}$
+\end_inset
+
+.
+ The capital transition equation then becomes:
+\begin_inset Formula 
+\[
+k_{t+1}(1+n)=\frac{\beta}{1+\beta}\left((1-\alpha)k^{\alpha}_{t}-g_{t}\right)
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+We see that higher government spending decreases capital accumulation and (usually,
+ but there can be multiple steady states) also steady state capital.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Graphics
+	filename pasted1.png
+	scale 60
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+\backslash
+textbf{Wasteful government spending in OLG compared to Ramsey}
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\begin_layout Plain Layout
+Both models are closed economies with capital accumulation and thus
+\end_layout
+
+\begin_layout Plain Layout
+have the same resource constraint
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+begin{align*}
+\end_layout
+
+\begin_layout Plain Layout
+y_t &= c_t+i_t+g_t 
+\backslash
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+    &= c_t+(1+n)k_{t+1}-(1-
+\backslash
+delta)k_t+g_t.
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+end{align*}
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\begin_layout Plain Layout
+Note that we allow for population growth $n$.
+ Imposing steady state
+\end_layout
+
+\begin_layout Plain Layout
+and using the CD production technology yields
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+begin{align*}
+\end_layout
+
+\begin_layout Plain Layout
+y &= c+(n+
+\backslash
+delta)k+g 
+\backslash
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+c &= k^
+\backslash
+alpha-(n+
+\backslash
+delta)k-g.
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+end{align*}
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\begin_layout Plain Layout
+In the Ramsey model the Euler equation pins down the steady state
+\end_layout
+
+\begin_layout Plain Layout
+rental rate and thus (along with the firm's optimality conditions)
+\end_layout
+
+\begin_layout Plain Layout
+the level of capital.
+ Consequently,
+ a permanent increase in government
+\end_layout
+
+\begin_layout Plain Layout
+spending financed through lump-sum taxation does not affect steady
+\end_layout
+
+\begin_layout Plain Layout
+state capital or production.
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\begin_layout Plain Layout
+Comparing the low and high government spending steady states yields
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+begin{align*}
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+Delta c &= 
+\backslash
+Delta y-(n+
+\backslash
+delta)
+\backslash
+Delta k-
+\backslash
+Delta g 
+\backslash
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+         &= 0-(n+
+\backslash
+delta)
+\backslash
+cdot 0-
+\backslash
+Delta g 
+\backslash
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+-
+\backslash
+Delta c &= 
+\backslash
+Delta g.
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+end{align*}
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\begin_layout Plain Layout
+Thus,
+ consumption decreases by the same amount that government
+\end_layout
+
+\begin_layout Plain Layout
+spending increases.
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\begin_layout Plain Layout
+In the OLG model,
+ however,
+ government spending affects steady state
+\end_layout
+
+\begin_layout Plain Layout
+capital accumulation.
+ The intuition is that households want to
+\end_layout
+
+\begin_layout Plain Layout
+smooth consumption over their lifetime due to diminishing marginal
+\end_layout
+
+\begin_layout Plain Layout
+utility of consumption.
+ Thus,
+ when taxes increase,
+ young households
+\end_layout
+
+\begin_layout Plain Layout
+reduce both consumption and savings,
+ spreading the burden of taxation
+\end_layout
+
+\begin_layout Plain Layout
+across both periods of their lives.
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\begin_layout Plain Layout
+Since the savings of young households determine next period's capital
+\end_layout
+
+\begin_layout Plain Layout
+stock,
+ we have
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+[
+\end_layout
+
+\begin_layout Plain Layout
+g_t
+\backslash
+uparrow
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+implies (w_t-g_t)
+\backslash
+downarrow
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+implies a_{t+1}
+\backslash
+downarrow
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+implies k_{t+1}
+\backslash
+downarrow
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+implies y_{t+1}
+\backslash
+downarrow.
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+]
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\begin_layout Plain Layout
+Taking the total differential of the steady state resource constraint
+\end_layout
+
+\begin_layout Plain Layout
+yields
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+begin{align*}
+\end_layout
+
+\begin_layout Plain Layout
+dc &= f'(k)dk-(n+
+\backslash
+delta)dk-dg 
+\backslash
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+   &= 
+\backslash
+left[f'(k)-(n+
+\backslash
+delta)
+\backslash
+right]dk-dg.
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+end{align*}
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\begin_layout Plain Layout
+Notice that lower capital has two opposing effects on consumption.
+\end_layout
+
+\begin_layout Plain Layout
+We produce less,
+ but we also need less investment to maintain the
+\end_layout
+
+\begin_layout Plain Layout
+steady state capital stock per worker.
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\begin_layout Plain Layout
+Suppose the economy is dynamically efficient such that
+\end_layout
+
+\begin_layout Plain Layout
+$f'(k)>n+
+\backslash
+delta$.
+ On the stable steady state branch we then have
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+[
+\end_layout
+
+\begin_layout Plain Layout
+g
+\backslash
+uparrow 
+\backslash
+implies k
+\backslash
+downarrow
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+implies
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+underbrace{
+\backslash
+left[f'(k)-(n+
+\backslash
+delta)
+\backslash
+right]}_{>0}
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+underbrace{dk}_{<0}<0
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+implies -dc>dg.
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+]
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\begin_layout Plain Layout
+The intuition is that the loss in production exceeds the savings
+\end_layout
+
+\begin_layout Plain Layout
+from maintaining a lower capital stock.
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\begin_layout Plain Layout
+Thus,
+ wasteful government spending reduces steady state consumption
+\end_layout
+
+\begin_layout Plain Layout
+by more in a dynamically efficient OLG economy than in a Ramsey economy.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section
+Solving dynamic inefficiency 
+\end_layout
+
+\begin_layout Standard
+We now turn to different possible government driven solutions to accesive capital accumulation:
+ 
+\begin_inset Formula $f'(k^{*})<f'(k^{gr})=n$
+\end_inset
+
+ a.k.a.
+ 
+\emph on
+dynamic inefficiency
+\emph default
+ (in an economy without depreciation 
+\begin_inset Formula $\delta=0$
+\end_inset
+
+).
+ 
+\end_layout
+
+\begin_layout Subsection
+Government debt system
+\end_layout
+
+\begin_layout Standard
+Firstly we take a look at government holding debt in order to diverting some of the asset-investiment from capital towards government debt (that thus needs to pay out the same gross return of 
+\begin_inset Formula $1+r_{t+1}$
+\end_inset
+
+.
+ That is households can invest in government bonds 
+\begin_inset Formula $b_{t}$
+\end_inset
+
+ that pay out 
+\begin_inset Formula $(1+r_{t})$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsubsection
+Households
+\end_layout
+
+\begin_layout Standard
+The households have another asset they can invest in (government debt),
+ but because this has the exact same return as capital nothing really changes.
+ But lets for completeness see why.
+ The household solves
+\begin_inset Formula 
+\begin{align*}
+\max_{c_{1,t},c_{2,t+1}} & u(c_{1,t})+\beta u(c_{2,t+1})\\
+ & s.t.\\
+a_{t+1}+b_{t+1}+c_{1,t} & =w_{t}-\tau_{t}\\
+c_{2,t+1} & =(1+r_{t+1})(a_{t+1}+b_{t+1})
+\end{align*}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+with the Lagrangian
+\begin_inset Formula 
+\[
+\mathcal{L}=u(c_{1,t})+\beta u(c_{2,t+1})-\lambda\left(a_{t+1}+b_{t+1}+c_{1,t}-(w_{t}-\tau_{t})\right)-\mu\left(c_{2,t+1}-(1+r_{t+1})(a_{t+1}+b_{t+1})\right)
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+or equivalently in PV terms (i show that this is equivalent earlier in the document):
+\begin_inset Formula 
+\[
+\mathcal{L}^{pv}=u(c_{1,t})+\beta u(c_{2,t+1})-\gamma\left(c_{1,t}+\frac{c_{2,t+1}}{1+r_{t+1}}-(w_{t}-\tau_{t})\right)
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+with first order conditions
+\begin_inset Formula 
+\begin{align*}
+\frac{\partial\mathcal{L}}{\partial c_{1,t}} & =0:u'(c_{1,t})=\lambda\\
+\frac{\partial\mathcal{L}}{\partial c_{2,t+1}} & =0:\beta u'(c_{2,t+1})=\mu\\
+\frac{\partial\mathcal{L}}{\partial a_{t+1}} & =0:\lambda=(1+r_{t+1})\mu\\
+\frac{\partial\mathcal{L}}{\partial b_{t+1}} & =0:\lambda=(1+r_{t+1})\mu
+\end{align*}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Combining the first equation with either the third or fourth and then the second yields the classic consumption Euler equation
+\begin_inset Formula 
+\[
+u'(c_{1,t})=\lambda=(1+r_{t+1})\mu=\beta(1+r_{t+1})u'(c_{2,t+1}).
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+with log-utility (
+\begin_inset Formula $u(c)=\ln(c)$
+\end_inset
+
+) the derivation is exactly above but where 
+\begin_inset Formula $a_{t+1}+b_{t+1}$
+\end_inset
+
+ replaces 
+\begin_inset Formula $a_{t+1}$
+\end_inset
+
+ as the savings term.
+ Therefore we get the well known 
+\begin_inset Formula 
+\begin{align*}
+a_{t+1}+b_{t+1} & =\frac{\beta}{1+\beta}\left(w_{t}-\tau_{t}\right)\\
+ & =\frac{\beta}{1+\beta}\left((1-\alpha)Ak^{\alpha}_{t}-\tau_{t}\right).
+\end{align*}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+For completeness:
+ This results from combining the EE with the BC (budget constraint).
+\end_layout
+
+\begin_layout Subsubsection
+Govenment
+\end_layout
+
+\begin_layout Standard
+Assume that the government holds debt as a share of capital-holdings:
+ 
+\begin_inset Formula $b_{t}=\gamma k_{t}$
+\end_inset
+
+.
+ The budgetconstraint is explained earlier
+\begin_inset Formula 
+\[
+B_{t+1}+\tau_{t}L_{t}=(1+r_{t})B_{t}+G_{t}.
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+In this analysis we don't consider government spending and thus set this to 
+\begin_inset Formula $G_{t}=0$
+\end_inset
+
+ and by dividing with the number of workers / young households we get
+\begin_inset Formula 
+\begin{align*}
+b_{t+1}(1+n)+\tau_{t} & =(1+r_{t})b_{t}\\
+\tau_{t} & =(1+r_{t})b_{t}-(1+n)b_{t+1}
+\end{align*}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Inserting this and the household savings condition (i.e.
+ 
+\begin_inset Formula $a_{t+1}=\frac{\beta}{1+\beta}\left(w_{t}-\tau_{t}\right)$
+\end_inset
+
+) along with asset market clearing (i.e.
+ 
+\begin_inset Formula $K_{t+1}+B_{t+1}=(a_{t+1}+b_{t+1})L_{t}$
+\end_inset
+
+ we get
+\begin_inset Formula 
+\begin{align*}
+K_{t+1}+B_{t+1} & =(a_{t+1}+b_{t+1})L_{t}\\
+ & =\left(\frac{\beta}{1+\beta}\left(w_{t}-\tau_{t}\right)\right)L_{t}\\
+(k_{t+1}+b_{t+1})(1+n) & =\frac{\beta}{1+\beta}\left(w_{t}-\tau_{t}\right)\\
+ & =\frac{\beta}{1+\beta}\left[(1-\alpha)k^{\alpha}_{t}-\tau_{t}\right]\\
+ & =\frac{\beta}{1+\beta}\left[(1-\alpha)k^{\alpha}_{t}-\left((1+r_{t})b_{t}-(1+n)b_{t+1}\right)\right]\\
+ & =\frac{\beta}{1+\beta}\left[(1-\alpha)Ak^{\alpha}_{t}-\left((1+\alpha Ak^{\alpha-1}_{t})b_{t}-(1+n)b_{t+1}\right)\right]
+\end{align*}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Insert the debt-size rule (
+\begin_inset Formula $b_{t}=\gamma k_{t}$
+\end_inset
+
+) finally yields the (implicit) capital-transition equation
+\begin_inset Foot
+status open
+
+\begin_layout Plain Layout
+I call it implicit because i dont bother isolating 
+\begin_inset Formula $k_{t+1}$
+\end_inset
+
+ as a function of 
+\begin_inset Formula $k_{t}$
+\end_inset
+
+ (which would then constitute a transition equation) since we only look at steady state here
+\end_layout
+
+\end_inset
+
+:
+\begin_inset Formula 
+\begin{align*}
+(k_{t+1}+\gamma k_{t+1})(1+n) & =\frac{\beta}{1+\beta}\left[(1-\alpha)Ak^{\alpha}_{t}-\left((1+\alpha Ak^{\alpha-1}_{t})\gamma k_{t}-(1+n)\gamma k_{t+1}\right)\right]\\
+(1+\gamma)k_{t+1} & =\frac{1}{1+n}\frac{\beta}{1+\beta}\left[(1-\alpha)Ak^{\alpha}_{t}-\left((1+\alpha Ak^{\alpha-1}_{t})\gamma k_{t}-(1+n)\gamma k_{t+1}\right)\right]\\
+k_{t+1} & =\frac{1}{(1+\gamma)}\frac{1}{1+n}\frac{\beta}{1+\beta}\left[(1-\alpha)Ak^{\alpha}_{t}-\left((1+\alpha Ak^{\alpha-1}_{t})\gamma k_{t}-(1+n)\gamma k_{t+1}\right)\right]
+\end{align*}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Steady state capital can thus be found:
+\begin_inset Formula 
+\begin{align*}
+k & =\frac{1}{(1+\gamma)}\frac{1}{1+n}\frac{\beta}{1+\beta}\left[(1-\alpha)Ak^{\alpha}-\left((1+\alpha Ak^{\alpha-1})\gamma k-(1+n)\gamma k\right)\right]\\
+ & =\frac{1}{(1+\gamma)}\frac{1}{1+n}\frac{\beta}{1+\beta}\left[(1-\alpha)Ak^{\alpha}-\left((\alpha Ak^{\alpha-1}-n)\gamma k\right)\right]\\
+ & =\frac{1}{(1+\gamma)}\frac{1}{1+n}\frac{\beta}{1+\beta}\left[(1-\alpha)Ak^{\alpha}-\left(\alpha Ak^{\alpha}\gamma\right)+n\gamma k\right]\\
+ & =\frac{1}{(1+\gamma)}\frac{1}{1+n}\frac{\beta}{1+\beta}\left[(1-\alpha-\alpha\gamma)Ak^{\alpha}+n\gamma k\right]\\
+k(1+\gamma)(1+n)(1+\beta) & =\beta\left[(1-\alpha-\alpha\gamma)Ak^{\alpha}+n\gamma k\right]\\
+k\left[(1+\gamma)(1+n)(1+\beta)-\beta n\gamma\right] & =\beta(1-\alpha-\alpha\gamma)Ak^{\alpha}\\
+k^{1-\alpha} & =\frac{\beta(1-\alpha-\alpha\gamma)A}{(1+\gamma)(1+n)(1+\beta)-\beta n\gamma}
+\end{align*}
+
+\end_inset
+
+
+\begin_inset Formula 
+\begin{equation}
+k=\left(\frac{\beta(1-\alpha-\alpha\gamma)A}{(1+\gamma)(1+n)(1+\beta)-\beta n\gamma}\right)^{\frac{1}{1-\alpha}}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+How does steady state capital react to increasing the government debt (i.e.
+ increasing 
+\begin_inset Formula $\gamma$
+\end_inset
+
+)?
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+\backslash
+begin{equation*}
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+begin{aligned}
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+frac{
+\backslash
+partial k}{
+\backslash
+partial
+\backslash
+gamma}
+\end_layout
+
+\begin_layout Plain Layout
+&=
+\backslash
+frac{1}{1-
+\backslash
+alpha}
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+left(
+\backslash
+frac{
+\backslash
+beta(1-
+\backslash
+alpha-
+\backslash
+alpha
+\backslash
+gamma)A}
+\end_layout
+
+\begin_layout Plain Layout
+{(1+
+\backslash
+gamma)(1+n)(1+
+\backslash
+beta)-
+\backslash
+beta n
+\backslash
+gamma}
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+right)^{
+\backslash
+frac{
+\backslash
+alpha}{1-
+\backslash
+alpha}}
+\backslash
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+&
+\backslash
+quad
+\backslash
+cdot
+\backslash
+frac{
+\end_layout
+
+\begin_layout Plain Layout
+-
+\backslash
+alpha
+\backslash
+beta A
+\backslash
+left[(1+
+\backslash
+gamma)(1+n)(1+
+\backslash
+beta)-
+\backslash
+beta n
+\backslash
+gamma
+\backslash
+right]
+\end_layout
+
+\begin_layout Plain Layout
+-
+\backslash
+beta(1-
+\backslash
+alpha-
+\backslash
+alpha
+\backslash
+gamma)A
+\backslash
+left[(1+n)(1+
+\backslash
+beta)-
+\backslash
+beta n
+\backslash
+right]}
+\end_layout
+
+\begin_layout Plain Layout
+{
+\backslash
+left[(1+
+\backslash
+gamma)(1+n)(1+
+\backslash
+beta)-
+\backslash
+beta n
+\backslash
+gamma
+\backslash
+right]^2}
+\backslash
+
+\backslash
+[8pt]
+\end_layout
+
+\begin_layout Plain Layout
+&=
+\backslash
+frac{1}{1-
+\backslash
+alpha}
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+left(
+\backslash
+frac{
+\backslash
+beta(1-
+\backslash
+alpha-
+\backslash
+alpha
+\backslash
+gamma)A}
+\end_layout
+
+\begin_layout Plain Layout
+{(1+
+\backslash
+gamma)(1+n)(1+
+\backslash
+beta)-
+\backslash
+beta n
+\backslash
+gamma}
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+right)^{
+\backslash
+frac{
+\backslash
+alpha}{1-
+\backslash
+alpha}}
+\backslash
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+&
+\backslash
+quad
+\backslash
+cdot
+\backslash
+frac{-
+\backslash
+beta A
+\backslash
+left[(1+n)(1+
+\backslash
+beta)-(1-
+\backslash
+alpha)
+\backslash
+beta n
+\backslash
+right]}
+\end_layout
+
+\begin_layout Plain Layout
+{
+\backslash
+left[(1+
+\backslash
+gamma)(1+n)(1+
+\backslash
+beta)-
+\backslash
+beta n
+\backslash
+gamma
+\backslash
+right]^2}
+\backslash
+
+\backslash
+[8pt]
+\end_layout
+
+\begin_layout Plain Layout
+&=-
+\backslash
+frac{
+\backslash
+beta A(1+n+
+\backslash
+beta+
+\backslash
+alpha
+\backslash
+beta n)}
+\end_layout
+
+\begin_layout Plain Layout
+{(1-
+\backslash
+alpha)
+\backslash
+left[(1+
+\backslash
+gamma)(1+n)(1+
+\backslash
+beta)-
+\backslash
+beta n
+\backslash
+gamma
+\backslash
+right]^2}
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+left(
+\backslash
+frac{
+\backslash
+beta(1-
+\backslash
+alpha-
+\backslash
+alpha
+\backslash
+gamma)A}
+\end_layout
+
+\begin_layout Plain Layout
+{(1+
+\backslash
+gamma)(1+n)(1+
+\backslash
+beta)-
+\backslash
+beta n
+\backslash
+gamma}
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+right)^{
+\backslash
+frac{
+\backslash
+alpha}{1-
+\backslash
+alpha}}
+\backslash
+
+\backslash
+[8pt]
+\end_layout
+
+\begin_layout Plain Layout
+&=-
+\backslash
+frac{k(1+n+
+\backslash
+beta+
+\backslash
+alpha
+\backslash
+beta n)}
+\end_layout
+
+\begin_layout Plain Layout
+{(1-
+\backslash
+alpha)(1-
+\backslash
+alpha-
+\backslash
+alpha
+\backslash
+gamma)
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+left[(1+
+\backslash
+gamma)(1+n)(1+
+\backslash
+beta)-
+\backslash
+beta n
+\backslash
+gamma
+\backslash
+right]}<0
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+end{aligned}
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+end{equation*}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+That is higher government debt moves savings from capital to un-productive government debt and thus induces the wanted dissaving.
+ The debt is then rolled over each period by taxing the young households.
+ 
+\end_layout
+
+\begin_layout Standard
+Proving that 
+\begin_inset Formula $\gamma^{gr}$
+\end_inset
+
+ can be achieved such that 
+\begin_inset Formula $k^{*}(\gamma^{gr})=k^{gr}$
+\end_inset
+
+ is just algebra:
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+\backslash
+begin{equation*}
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+begin{aligned}
+\end_layout
+
+\begin_layout Plain Layout
+k^{*}&=k^{gr}
+\backslash
+
+\backslash
+[8pt]
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+left(
+\backslash
+frac{
+\backslash
+beta(1-
+\backslash
+alpha-
+\backslash
+alpha
+\backslash
+gamma)A}
+\end_layout
+
+\begin_layout Plain Layout
+{(1+
+\backslash
+gamma)(1+n)(1+
+\backslash
+beta)-
+\backslash
+beta n
+\backslash
+gamma}
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+right)^{
+\backslash
+frac{1}{1-
+\backslash
+alpha}}
+\end_layout
+
+\begin_layout Plain Layout
+&=
+\backslash
+left(
+\backslash
+frac{
+\backslash
+alpha A}{n}
+\backslash
+right)^{
+\backslash
+frac{1}{1-
+\backslash
+alpha}}
+\backslash
+
+\backslash
+[8pt]
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+frac{
+\backslash
+beta(1-
+\backslash
+alpha-
+\backslash
+alpha
+\backslash
+gamma)A}
+\end_layout
+
+\begin_layout Plain Layout
+{(1+
+\backslash
+gamma)(1+n)(1+
+\backslash
+beta)-
+\backslash
+beta n
+\backslash
+gamma}
+\end_layout
+
+\begin_layout Plain Layout
+&=
+\backslash
+frac{
+\backslash
+alpha A}{n}
+\backslash
+
+\backslash
+[8pt]
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+beta n(1-
+\backslash
+alpha-
+\backslash
+alpha
+\backslash
+gamma)
+\end_layout
+
+\begin_layout Plain Layout
+&=
+\backslash
+alpha(1+
+\backslash
+gamma)(1+n)(1+
+\backslash
+beta)-
+\backslash
+alpha
+\backslash
+beta n
+\backslash
+gamma
+\backslash
+
+\backslash
+[8pt]
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+beta n(1-
+\backslash
+alpha)
+\end_layout
+
+\begin_layout Plain Layout
+&=
+\backslash
+alpha(1+
+\backslash
+gamma)(1+n)(1+
+\backslash
+beta)
+\backslash
+
+\backslash
+[8pt]
+\end_layout
+
+\begin_layout Plain Layout
+1+
+\backslash
+gamma
+\end_layout
+
+\begin_layout Plain Layout
+&=
+\backslash
+frac{
+\backslash
+beta n(1-
+\backslash
+alpha)}{
+\backslash
+alpha(1+n)(1+
+\backslash
+beta)}
+\backslash
+
+\backslash
+[8pt]
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+gamma^{gr}
+\end_layout
+
+\begin_layout Plain Layout
+&=
+\backslash
+frac{
+\backslash
+beta n(1-
+\backslash
+alpha)}{
+\backslash
+alpha(1+n)(1+
+\backslash
+beta)}-1
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+end{aligned}
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+end{equation*}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+That is,
+ we can achieve the Pareto improvement we talked about ealier using a government debt system that rolls over debt each period by issuing debt that is covered by population growth (so no need to tax).
+ 
+\end_layout
+
+\begin_layout Subsection
+Fully funded system
+\end_layout
+
+\begin_layout Standard
+The government forces young households to save 
+\begin_inset Formula $d_{t}>0$
+\end_inset
+
+ which the government invests at rate 
+\begin_inset Formula $r_{t+1}$
+\end_inset
+
+ and returns back to the household when old.
+ Formally 
+\begin_inset Formula $d_{t}$
+\end_inset
+
+ is subtracted from the young HH's budget constraint and 
+\begin_inset Formula $(1+r_{t+1})d_{t}$
+\end_inset
+
+ is added to the old HH's:
+\begin_inset Formula 
+\begin{align*}
+c_{1,t}+a_{t+1} & =w_{t}-\tau_{t}-d_{t}\\
+c_{2,t+1} & =(1+r_{t+1})a_{t+1}+(1+r_{t+1})d_{t}
+\end{align*}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+These can be rewritten to show why 
+\begin_inset Formula $d_{t}$
+\end_inset
+
+ won't affect anything:
+\begin_inset Formula 
+\begin{align*}
+c_{1,t}+\underbrace{(a_{t+1}+d_{t})}_{savings_{t}} & =w_{t}-\tau_{t}\\
+c_{2,t+1} & =(1+r_{t+1})\underbrace{\left(a_{t+1}+d_{t}\right)}_{savings_{t}}
+\end{align*}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Since there is no restriction on choosing 
+\begin_inset Formula $a_{t+1}$
+\end_inset
+
+ we know that households will just adjust 
+\begin_inset Formula $savings_{t}$
+\end_inset
+
+ regardless of 
+\begin_inset Formula $d_{t}$
+\end_inset
+
+ to the optimal level.
+ Thus this system changes nothing because the savings is simply relabeled and has the same exact return.
+\end_layout
+
+\begin_layout Subsection
+Pay-as-you-go system
+\end_layout
+
+\begin_layout Standard
+Now we take advantage of population growth.
+ Every period we collect 
+\begin_inset Formula $d_{t}$
+\end_inset
+
+ from young households and transfer it to old households.
+ Old households thus recieve
+\begin_inset Formula 
+\begin{align*}
+b_{t}N^{old}_{t} & =d_{t}L^{young}_{t}\\
+b_{t}\frac{L^{young}_{t}}{1+n} & =d_{t}L^{young}_{t}\\
+\frac{b_{t}}{1+n} & =d_{t}\\
+b_{t} & =(1+n)d_{t}.
+\end{align*}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+In words:
+ there are 
+\begin_inset Formula $1+n$
+\end_inset
+
+ young households (per old household) 
+\begin_inset Quotes eld
+\end_inset
+
+donating
+\begin_inset Quotes erd
+\end_inset
+
+ 
+\begin_inset Formula $d_{t}$
+\end_inset
+
+ kroners to old households.
+ Thus households receive a gross return of 
+\begin_inset Formula $(1+n)$
+\end_inset
+
+ with this system.
+ 
+\end_layout
+
+\begin_layout Standard
+The budget constraints are now
+\begin_inset Formula 
+\begin{align*}
+a_{t+1}+c_{1,t} & =w_{t}-\tau_{t}-d_{t}\\
+\\c_{2,t+1} & =(1+r_{t+1})a_{t+1}+b_{t+1}\\
+ & =(1+r_{t+1})a_{t+1}+(1+n)d_{t+1}.
+\end{align*}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+By assuming the same payment in each period (
+\begin_inset Formula $d_{t}=d_{t+1}=d$
+\end_inset
+
+) we get 
+\begin_inset Formula 
+\begin{align*}
+a_{t+1}+c_{1,t} & =w_{t}-\tau_{t}-d\\
+c_{2,t+1} & =(1+r_{t+1})a_{t+1}+(1+n)d.
+\end{align*}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Thus it is clear that the pay-as-you-go system takes advantage of population growth.
+ Intuitively (if the economy is dynamically inefficient,
+ 
+\begin_inset Formula $f'(k^{*})<n=f'(k^{gr}$
+\end_inset
+
+) the government could raise the forced contribution 
+\begin_inset Formula $d$
+\end_inset
+
+ and because households want to smooth this would imply lowering 
+\begin_inset Formula $a_{t+1}$
+\end_inset
+
+ and thus increasing 
+\begin_inset Formula $r=f'(k^{*})$
+\end_inset
+
+.
+ Just keep going untill 
+\begin_inset Formula $f'(k^{*})=f'(k^{gr})=n$
+\end_inset
+
+.
+\end_layout
+
+\end_body
+\end_document
